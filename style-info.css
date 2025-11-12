@@ -1,0 +1,231 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  background-color: #fffaf7;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 10;
+}
+
+.logo img {
+  height: 45px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: #b67c4c;
+}
+
+/* BANNER */
+.info-banner {
+  background: url('banner-info.jpg') center/cover no-repeat;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  position: relative;
+}
+
+.info-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.banner-overlay {
+  position: relative;
+  z-index: 2;
+}
+
+.banner-overlay h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.banner-overlay p {
+  font-size: 1.2rem;
+  font-weight: 300;
+}
+
+/* LOCATION SECTION */
+.location-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 80px 10%;
+  gap: 40px;
+  flex-wrap: wrap;
+  background-color: #fff;
+}
+
+.location-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.location-text h2 {
+  color: #b67c4c;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 15px;
+}
+
+.location-map {
+  flex: 1;
+  min-width: 300px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* LEGAL SECTION */
+.legal-section {
+  text-align: center;
+  padding: 80px 10%;
+  background-color: #fffaf7;
+}
+
+.legal-section h2 {
+  color: #b67c4c;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 15px;
+}
+
+.legal-section p {
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+  color: #444;
+}
+
+.legal-logos {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.legal-logos img {
+  width: 100px;
+  filter: brightness(0.8);
+}
+
+/* MEMBERSHIP FORM */
+.membership-section {
+  text-align: center;
+  padding: 80px 10%;
+  background-color: #fff;
+}
+
+.membership-section h2 {
+  color: #b67c4c;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 10px;
+}
+
+.membership-section p {
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.membership-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.membership-form input,
+.membership-form select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.membership-form button {
+  padding: 12px;
+  background-color: #b67c4c;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 1rem;
+}
+
+.membership-form button:hover {
+  background-color: #9d6841;
+}
+
+/* FOOTER */
+footer {
+  background: #f4f1ef;
+  text-align: center;
+  padding: 25px 0;
+  color: #555;
+  font-size: 0.9rem;
+  border-top: 1px solid #e2d8d3;
+}
+
+/* FADE IN ANIMATION */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1.2s forwards ease-out;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .location-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .info-banner h1 {
+    font-size: 2.2rem;
+  }
+}

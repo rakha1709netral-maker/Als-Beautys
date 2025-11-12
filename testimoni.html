@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALS Beauty - Testimoni</title>
+  <link rel="stylesheet" href="style-testimoni.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">
+      <img src="logo.png" alt="ALS Beauty Logo">
+    </div>
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li><a href="testimoni.html" class="active">Testimoni</a></li>
+        <li><a href="info.html">More Info</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- BANNER -->
+  <section class="banner">
+    <div class="slider">
+      <img src="banner5.jpeg" alt="Banner 1" class="slide active">
+      <img src="banner6.jpeg" alt="Banner 2" class="slide">
+      <img src="banner7.jpeg" alt="Banner 3" class="slide">
+      <div class="dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERT TESTIMONY -->
+  <section class="expert-section fade-in">
+    <div class="expert-card">
+      <div class="expert-img">
+        <img src="drt.jpeg" alt="Ahli Kecantikan ALS Beauty">
+      </div>
+      <div class="expert-text">
+        <h2>Ulasan Ahli Kecantikan 🌸</h2>
+        <p>
+          “ALS Beauty telah melalui berbagai tahap pengujian dermatologi dan terbukti aman untuk semua jenis kulit.
+          Setiap produk dirancang dengan bahan pilihan yang telah diuji oleh ahli kecantikan profesional.
+          Saya percaya bahwa ALS Beauty adalah representasi dari keindahan alami yang aman dan elegan.”
+        </p>
+        <h4>- Dr. Clara Anindya, Dermatologist</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONI USER -->
+  <section class="testimonial-gallery fade-in">
+    <h2 class="section-title">Testimoni</h2>
+    <div class="scroll-container">
+      <div class="testi-card"><img src="t1.jpg" alt="Testimoni 1"></div>
+      <div class="testi-card"><img src="t2.jpg" alt="Testimoni 2"></div>
+      <div class="testi-card"><img src="t3.jpg" alt="Testimoni 3"></div>
+      <div class="testi-card"><img src="t4.jpg" alt="Testimoni 4"></div>
+      <div class="testi-card"><img src="t5.jpg" alt="Testimoni 5"></div>
+      <div class="testi-card"><img src="t6.jpg" alt="Testimoni 6"></div>
+      <div class="testi-card"><img src="t7.jpg" alt="Testimoni 7"></div>
+      <div class="testi-card"><img src="t8.jpg" alt="Testimoni 8"></div>
+      <div class="testi-card"><img src="t9.jpg" alt="Testimoni 9"></div>
+      <div class="testi-card"><img src="t10.jpg" alt="Testimoni 10"></div>
+      <div class="testi-card"><img src="t11.jpg" alt="Testimoni 11"></div>
+      <div class="testi-card"><img src="t12.jpg" alt="Testimoni 12"></div>
+      <div class="testi-card"><img src="t13.jpg" alt="Testimoni 13"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 ALS Beauty — All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Banner Auto Slide
+    let slideIndex = 0;
+    const slides = document.querySelectorAll('.slide');
+    const dots = document.querySelectorAll('.dot');
+
+    function showSlides() {
+      slides.forEach((slide, i) => {
+        slide.classList.remove('active');
+        dots[i].classList.remove('active');
+      });
+      slideIndex = (slideIndex + 1) % slides.length;
+      slides[slideIndex].classList.add('active');
+      dots[slideIndex].classList.add('active');
+    }
+
+    dots.forEach((dot, i) => {
+      dot.addEventListener('click', () => {
+        slides.forEach((s, j) => {
+          s.classList.remove('active');
+          dots[j].classList.remove('active');
+        });
+        slideIndex = i;
+        slides[i].classList.add('active');
+        dot.classList.add('active');
+      });
+    });
+
+    setInterval(showSlides, 4000);
+  </script>
+</body>
+</html>
